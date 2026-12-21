@@ -4,9 +4,9 @@
   "downloadUrl": "https://github.com/Divincy/myFinance/releases/download/1.3.3/myFinance.v1.3.3.apk",
   "forceUpdate": false,
   "changelog": [
-    "Peningkatan performa pencatatan transaksi",
+    "Perubahan UI Slip Gaji yang baru",
     "Fitur notifikasi pembaruan otomatis",
-    "Perbaikan bug pada kalkulasi saldo",
+    "Fix bug",
     "Logo aplikasi baru"
   ]
 }
