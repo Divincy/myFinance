@@ -1,12 +1,13 @@
 {
-  "versionCode": 6,
-  "versionName": "1.3.3",
-  "downloadUrl": "https://github.com/Divincy/myFinance/releases/download/1.3.3/myFinance.v1.3.3.apk",
+  "versionCode": 7,
+  "versionName": "1.3.4",
+  "downloadUrl": "https://github.com/Divincy/myFinance/releases/download/1.3.4/myFinance.v1.3.4.apk",
   "forceUpdate": false,
   "changelog": [
-    "Perubahan UI Slip Gaji yang baru",
-    "Fitur notifikasi pembaruan otomatis",
-    "Fix bug",
-    "Logo aplikasi baru"
+    "Perbaikan bug aplikasi",
+    "Menghapus tap-highlight pada tombol",
+    "Menambahkan action detail pada Card Overwiew",
+    "Menambahakan fitur download Payslip",
+    "Pengguna dapat menambahkan logo perusahaan"
   ]
 }
