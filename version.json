@@ -1,13 +1,10 @@
 {
-  "versionCode": 7,
-  "versionName": "1.3.4",
-  "downloadUrl": "https://github.com/Divincy/myFinance/releases/download/1.3.4/myFinance.v1.3.4.apk",
+  "versionCode": 8,
+  "versionName": "1.3.5",
+  "downloadUrl": "https://github.com/Divincy/myFinance/releases/download/1.3.5/myFinance.v1.3.5.apk",
   "forceUpdate": false,
   "changelog": [
-    "Perbaikan bug aplikasi",
-    "Menghapus tap-highlight pada tombol",
-    "Menambahkan action detail pada Card Overwiew",
-    "Menambahakan fitur download Payslip",
-    "Pengguna dapat menambahkan logo perusahaan"
+    "Tarif pajak telah diperbarui",
+    "Penambahan tarif JKK di Status Pajak"
   ]
 }
